@@ -1,7 +1,7 @@
 
 **Pain between shoulder blades and chest – How it radiates?**
 
-Simply saying **pain between shoulder blades and chest,** its aches radiate to the chest. As shoulder resides in a close relation with the chest, the whole pain takes the path towards chest side. But wait and think what shoulder blades actually are? Do you really know about it? Do you know where these are located inside your body? Thus, before going into the deep discussion on pain between shoulder and blades, let’s explore its basis.
+Simply saying **pain between shoulder blades and chest,** its aches radiate to the chest. As shoulder resides in a close relation with the chest, the whole pain takes the path towards chest side. But wait and think what shoulder blades actually are? Do you really know about it? Do you know where these are located inside your body? Thus, before going into the deep discussion on [pain between shoulder and blades,](http://healthandcaretips.com/) let’s explore its basis.
 
 **What are shoulder Blades?**
 
@@ -9,7 +9,7 @@ Right at your top back, two triangular shaped bones reside that are known as sho
 
 **Origination of pain between shoulder blades and chest**
 
-Pain in shoulder blades and chest becomes chronic sometimes as well. As a result of common injury, stress, bad postures and lung disorder, the shoulder blade initiates its pain. Summing up, this severe pain originates due to the following shortages:
+[Pain in shoulder blades and chest](http://healthandcaretips.com/) becomes chronic sometimes as well. As a result of common injury, stress, bad postures and lung disorder, the shoulder blade initiates its pain. Summing up, this severe pain originates due to the following shortages:
 Joint Disorders
 Once you have done something unusual with your muscles, your joints get disrupt for the specific moment until they become used to it. Such joint disorders because your shoulder blades to experience severe pain leading towards the chest problems. With the unusual bone movement, the joints become stretched and start to inflammation even. Continuation of pain for several days is something a question mark that needs to be checked soon.
 
